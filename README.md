@@ -1,16 +1,53 @@
-# React + Vite
+# ⚡ Algorithm Visualizer Suite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[![Live Demo](https://img.shields.io/badge/demo-live-brightgreen?style=for-the-badge&logo=vercel)](https://algorithm-visualizer-seven-eosin.vercel.app)
+[![React](https://img.shields.io/badge/react-18-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
+[![Vite](https://img.shields.io/badge/vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev)
 
-Currently, two official plugins are available:
+&gt; Interactive visualizations for fundamental computer science algorithms. Built from scratch with React and HTML5 Canvas — no algorithm libraries used.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+![Screenshot](screenshot1.png)
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Live Demo
+(https://algorithm-visualizer-seven-eosin.vercel.app)
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📊 Visualizers
+
+### Pathfinding
+- **Dijkstra's Algorithm** — weighted shortest path
+- **A* Search** — heuristic-guided pathfinding
+- **BFS** — unweighted shortest path
+- **DFS** — exhaustive search
+- Draw walls by clicking/dragging on the grid
+
+### Sorting
+- **Bubble Sort** — O(n²) with pairwise comparisons
+- **Quick Sort** — divide and conquer with pivot visualization
+- **Merge Sort** — divide and merge with overwrite animation
+
+### Neural Network
+- **Forward Pass Visualization** — watch activations propagate through layers
+- Xavier-initialized weights, sigmoid activations
+- Real-time value display on each neuron
+
+---
+
+## 🛠️ Tech Stack
+- React 18 + Vite
+- React Router (tab navigation)
+- HTML5 Canvas (neural net rendering)
+- Pure JavaScript algorithms (no libraries)
+
+---
+
+## 🧠 What I Learned
+Implementing A* from scratch taught me why the heuristic must be admissible (never overestimate). I initially used Euclidean distance and noticed suboptimal paths on grid graphs — switching to Manhattan distance fixed it because it exactly matches the 4-directional movement cost.
+
+---
+
+
+&gt; Built by [Shourya Sharan](https://github.com/shouryasharan7-netizen)
